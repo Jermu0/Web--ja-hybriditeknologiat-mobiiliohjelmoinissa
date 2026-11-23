@@ -82,7 +82,9 @@ const styles = StyleSheet.create({
   },
   title: {
     fontWeight: 'bold',
-    fontSize: 12,
+    fontSize: 24,
+    marginBottom: 16,
+    textAlign: 'center',
   },
 
 
