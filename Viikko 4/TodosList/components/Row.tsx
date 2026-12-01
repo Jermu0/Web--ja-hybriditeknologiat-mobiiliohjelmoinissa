@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
     },
 
     completedText: {
-        textDecorationLine: 'line-through',
+        //textDecorationLine: 'line-through',
         color: '#000'
     }
 })
